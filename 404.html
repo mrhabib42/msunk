@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Page Not Found — MSUNK</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<!-- ============ NAVBAR ============ -->
+<header>
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <button class="mobile-toggle nav-icon-btn" id="mobile-toggle"><i class="fa-solid fa-bars"></i></button>
+
+    <a href="index.html" class="brand">
+      <svg class="brand-mark" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs><linearGradient id="lg1" x1="0" y1="0" x2="44" y2="44"><stop offset="0" stop-color="#2A3EFF"/><stop offset="1" stop-color="#FF5A1F"/></linearGradient></defs>
+        <rect width="44" height="44" rx="12" fill="#0B0C0E"/>
+        <path d="M9 32V13l13 12 13-12v19" stroke="url(#lg1)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      </svg>
+      <span><span class="brand-word">MSUNK</span><span class="brand-tag">Urban Style</span></span>
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li>
+        <a href="products.html?category=Mens%20Shirts">Men <i class="fa-solid fa-chevron-down chev"></i></a>
+        <div class="mega">
+          <div class="mega-col"><h5>Mens Shop</h5>
+            <a href="products.html?category=Mens%20Shirts">Mens Shirts</a>
+            <a href="products.html?category=Mens%20Shoes">Mens Shoes</a>
+            <a href="products.html?category=Mens%20Watches">Mens Watches</a>
+          </div>
+          <div class="mega-feature"><img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&crop=edges&w=400&h=500&q=80" alt="Men\'s collection"><span>Mens Store →</span></div>
+        </div>
+      </li>
+      <li>
+        <a href="products.html?category=Womens%20Dresses">Women <i class="fa-solid fa-chevron-down chev"></i></a>
+        <div class="mega">
+          <div class="mega-col"><h5>Womens Shop</h5>
+            <a href="products.html?category=Womens%20Dresses">Womens Dresses</a>
+            <a href="products.html?category=Womens%20Shoes">Womens Shoes</a>
+            <a href="products.html?category=Womens%20Bags">Womens Bags</a>
+            <a href="products.html?category=Womens%20Watches">Womens Watches</a>
+            <a href="products.html?category=Jewellery">Jewellery</a>
+          </div>
+          <div class="mega-feature"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&crop=edges&w=400&h=500&q=80" alt="Women\'s collection"><span>Womens Store →</span></div>
+        </div>
+      </li>
+      <li>
+        <a href="products.html?category=Laptops">Tech <i class="fa-solid fa-chevron-down chev"></i></a>
+        <div class="mega">
+          <div class="mega-col"><h5>Electronics</h5>
+            <a href="products.html?category=Laptops">Laptops</a>
+            <a href="products.html?category=Smartphones">Smartphones</a>
+            <a href="products.html?category=Tablets">Tablets</a>
+          </div>
+          <div class="mega-feature"><img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&crop=edges&w=400&h=500&q=80" alt="Tech collection"><span>Tech Store →</span></div>
+        </div>
+      </li>
+      <li>
+        <a href="products.html?category=Beauty">Lifestyle <i class="fa-solid fa-chevron-down chev"></i></a>
+        <div class="mega">
+          <div class="mega-col"><h5>Self Care</h5>
+            <a href="products.html?category=Beauty">Beauty</a>
+            <a href="products.html?category=Skincare">Skincare</a>
+            <a href="products.html?category=Fragrances">Fragrances</a>
+          </div>
+          <div class="mega-col"><h5>Home & Groceries</h5>
+            <a href="products.html?category=Home%20Decor">Home Decor</a>
+            <a href="products.html?category=Furniture">Furniture</a>
+            <a href="products.html?category=Groceries">Groceries</a>
+          </div>
+          <div class="mega-feature"><img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&crop=edges&w=400&h=500&q=80" alt="Lifestyle collection"><span>Lifestyle →</span></div>
+        </div>
+      </li>
+      <li><a href="products.html">All Products</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <form class="search-toggle-form" id="nav-search-form">
+        <input type="search" class="search-input" id="nav-search-input" placeholder="Search products, brands...">
+        <button type="button" class="nav-icon-btn" id="search-toggle-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+        <div class="search-suggestions" id="search-suggestions"></div>
+      </form>
+      <button class="nav-icon-btn theme-toggle-btn" title="Toggle dark mode"><i class="fa-solid fa-moon"></i></button>
+      <a href="products.html?wishlist=1" class="nav-icon-btn" title="Wishlist" style="position:relative;">
+        <i class="fa-regular fa-heart"></i><span class="badge-count js-wishlist-count">0</span>
+      </a>
+      <a href="cart.html" class="nav-icon-btn" title="Cart" style="position:relative;">
+        <i class="fa-solid fa-bag-shopping"></i><span class="badge-count js-cart-count">0</span>
+      </a>
+      <button type="button" class="nav-icon-btn" title="Account" onclick="Toast.show('Account sign-in is coming soon')"><i class="fa-regular fa-user"></i></button>
+    </div>
+  </div>
+</nav>
+</header>
+
+<!-- ============ MOBILE DRAWER ============ -->
+<div class="mobile-drawer" id="mobile-drawer">
+  <div class="mobile-drawer-overlay"></div>
+  <div class="mobile-drawer-panel">
+    <div class="mobile-close" id="mobile-close"><i class="fa-solid fa-xmark"></i></div>
+    <a href="index.html">Home</a>
+    <a href="products.html?category=Mens%20Shirts">Mens Shirts</a>
+    <a href="products.html?category=Mens%20Shoes">Mens Shoes</a>
+    <a href="products.html?category=Womens%20Dresses">Womens Dresses</a>
+    <a href="products.html?category=Womens%20Shoes">Womens Shoes</a>
+    <a href="products.html?category=Womens%20Bags">Womens Bags</a>
+    <a href="products.html?category=Smartphones">Smartphones</a>
+    <a href="products.html?category=Laptops">Laptops</a>
+    <a href="products.html?category=Beauty">Beauty</a>
+    <a href="products.html">All Products</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="cart.html">Cart</a>
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    <div class="foot-bottom" style="border-top:1px solid rgba(255,255,255,.1); padding-top:24px;">
+      <span>© 2026 MSUNK. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+<script src="js/cart.js"></script>
+<script src="js/footer.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

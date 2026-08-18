@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /checkout.html
+Disallow: /cart.html
+
+Sitemap: https://www.msunk.com/sitemap.xml

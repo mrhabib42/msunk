@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checkout — MSUNK Urban Style</title>
+<meta name="description" content="Secure checkout for your MSUNK order — billing, shipping and payment in one place.">
+<link rel="canonical" href="https://www.msunk.com/checkout.html">
+<link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<div id="page-loader"><div class="loader-mark">MSUNK<div class="loader-bar"></div></div></div>
+
+<!-- ============ NAVBAR ============ -->
+<header>
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <button class="mobile-toggle nav-icon-btn" id="mobile-toggle"><i class="fa-solid fa-bars"></i></button>
+
+    <a href="index.html" class="brand">
+      <svg class="brand-mark" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs><linearGradient id="lg1" x1="0" y1="0" x2="44" y2="44"><stop offset="0" stop-color="#2A3EFF"/><stop offset="1" stop-color="#FF5A1F"/></linearGradient></defs>
+        <rect width="44" height="44" rx="12" fill="#0B0C0E"/>
+        <path d="M9 32V13l13 12 13-12v19" stroke="url(#lg1)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      </svg>
+      <span><span class="brand-word">MSUNK</span><span class="brand-tag">Urban Style</span></span>
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li>
+        <a href="products.html?category=Mens%20Shirts">Men <i class="fa-solid fa-chevron-down chev"></i></a>
+        <div class="mega">
+          <div class="mega-col"><h5>Mens Shop</h5>
+            <a href="products.html?category=Mens%20Shirts">Mens Shirts</a>
+            <a href="products.html?category=Mens%20Shoes">Mens Shoes</a>
+            <a href="products.html?category=Mens%20Watches">Mens Watches</a>
+          </div>
+          <div class="mega-feature"><img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&crop=edges&w=400&h=500&q=80" alt="Men\'s collection"><span>Mens Store →</span></div>
+        </div>
+      </li>
+      <li>
+        <a href="products.html?category=Womens%20Dresses">Women <i class="fa-solid fa-chevron-down chev"></i></a>
+        <div class="mega">
+          <div class="mega-col"><h5>Womens Shop</h5>
+            <a href="products.html?category=Womens%20Dresses">Womens Dresses</a>
+            <a href="products.html?category=Womens%20Shoes">Womens Shoes</a>
+            <a href="products.html?category=Womens%20Bags">Womens Bags</a>
+            <a href="products.html?category=Womens%20Watches">Womens Watches</a>
+            <a href="products.html?category=Jewellery">Jewellery</a>
+          </div>
+          <div class="mega-feature"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&crop=edges&w=400&h=500&q=80" alt="Women\'s collection"><span>Womens Store →</span></div>
+        </div>
+      </li>
+      <li>
+        <a href="products.html?category=Laptops">Tech <i class="fa-solid fa-chevron-down chev"></i></a>
+        <div class="mega">
+          <div class="mega-col"><h5>Electronics</h5>
+            <a href="products.html?category=Laptops">Laptops</a>
+            <a href="products.html?category=Smartphones">Smartphones</a>
+            <a href="products.html?category=Tablets">Tablets</a>
+          </div>
+          <div class="mega-feature"><img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&crop=edges&w=400&h=500&q=80" alt="Tech collection"><span>Tech Store →</span></div>
+        </div>
+      </li>
+      <li>
+        <a href="products.html?category=Beauty">Lifestyle <i class="fa-solid fa-chevron-down chev"></i></a>
+        <div class="mega">
+          <div class="mega-col"><h5>Self Care</h5>
+            <a href="products.html?category=Beauty">Beauty</a>
+            <a href="products.html?category=Skincare">Skincare</a>
+            <a href="products.html?category=Fragrances">Fragrances</a>
+          </div>
+          <div class="mega-col"><h5>Home & Groceries</h5>
+            <a href="products.html?category=Home%20Decor">Home Decor</a>
+            <a href="products.html?category=Furniture">Furniture</a>
+            <a href="products.html?category=Groceries">Groceries</a>
+          </div>
+          <div class="mega-feature"><img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&crop=edges&w=400&h=500&q=80" alt="Lifestyle collection"><span>Lifestyle →</span></div>
+        </div>
+      </li>
+      <li><a href="products.html">All Products</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <form class="search-toggle-form" id="nav-search-form">
+        <input type="search" class="search-input" id="nav-search-input" placeholder="Search products, brands...">
+        <button type="button" class="nav-icon-btn" id="search-toggle-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+        <div class="search-suggestions" id="search-suggestions"></div>
+      </form>
+      <button class="nav-icon-btn theme-toggle-btn" title="Toggle dark mode"><i class="fa-solid fa-moon"></i></button>
+      <a href="products.html?wishlist=1" class="nav-icon-btn" title="Wishlist" style="position:relative;">
+        <i class="fa-regular fa-heart"></i><span class="badge-count js-wishlist-count">0</span>
+      </a>
+      <a href="cart.html" class="nav-icon-btn" title="Cart" style="position:relative;">
+        <i class="fa-solid fa-bag-shopping"></i><span class="badge-count js-cart-count">0</span>
+      </a>
+      <button type="button" class="nav-icon-btn" title="Account" onclick="Toast.show('Account sign-in is coming soon')"><i class="fa-regular fa-user"></i></button>
+    </div>
+  </div>
+</nav>
+</header>
+
+<!-- ============ MOBILE DRAWER ============ -->
+<div class="mobile-drawer" id="mobile-drawer">
+  <div class="mobile-drawer-overlay"></div>
+  <div class="mobile-drawer-panel">
+    <div class="mobile-close" id="mobile-close"><i class="fa-solid fa-xmark"></i></div>
+    <a href="index.html">Home</a>
+    <a href="products.html?category=Mens%20Shirts">Mens Shirts</a>
+    <a href="products.html?category=Mens%20Shoes">Mens Shoes</a>
+    <a href="products.html?category=Womens%20Dresses">Womens Dresses</a>
+    <a href="products.html?category=Womens%20Shoes">Womens Shoes</a>
+    <a href="products.html?category=Womens%20Bags">Womens Bags</a>
+    <a href="products.html?category=Smartphones">Smartphones</a>
+    <a href="products.html?category=Laptops">Laptops</a>
+    <a href="products.html?category=Beauty">Beauty</a>
+    <a href="products.html">All Products</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="cart.html">Cart</a>
+  </div>
+</div><section class="page-hero" style="padding:44px 0 32px;">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Home</a> <i class="fa-solid fa-chevron-right" style="font-size:9px;"></i> <a href="cart.html">Cart</a> <i class="fa-solid fa-chevron-right" style="font-size:9px;"></i> <span>Checkout</span></div>
+    <h1>Checkout</h1>
+  </div>
+</section>
+
+<main class="section-tight">
+  <div class="container">
+
+    <div class="checkout-steps">
+      <div class="step done">1. Cart</div>
+      <div class="step active">2. Checkout</div>
+      <div class="step">3. Confirmation</div>
+    </div>
+
+    <form id="checkout-form" novalidate>
+      <div class="checkout-layout">
+        <div>
+          <div class="form-card">
+            <h4><span class="step-num">1</span> Billing Details</h4>
+            <div class="form-grid">
+              <div class="form-field"><label>First Name</label><input type="text" name="firstName" required><div class="field-error">First name is required</div></div>
+              <div class="form-field"><label>Last Name</label><input type="text" name="lastName" required><div class="field-error">Last name is required</div></div>
+              <div class="form-field full"><label>Email Address</label><input type="email" name="email" required><div class="field-error">Enter a valid email address</div></div>
+              <div class="form-field"><label>Phone Number</label><input type="tel" name="phone" required><div class="field-error">Enter a valid phone number</div></div>
+              <div class="form-field"><label>Country</label>
+                <select name="country" required>
+                  <option value="">Select country</option>
+                  <option>United States</option><option>United Kingdom</option><option>Canada</option>
+                  <option>Pakistan</option><option>Australia</option><option>Germany</option><option>UAE</option>
+                </select>
+                <div class="field-error">Select your country</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-card">
+            <h4><span class="step-num">2</span> Shipping Address</h4>
+            <div class="form-grid">
+              <div class="form-field full"><label>Street Address</label><input type="text" name="address" required><div class="field-error">Address is required</div></div>
+              <div class="form-field"><label>City</label><input type="text" name="city" required><div class="field-error">City is required</div></div>
+              <div class="form-field"><label>State / Province</label><input type="text" name="state" required><div class="field-error">State is required</div></div>
+              <div class="form-field"><label>ZIP / Postal Code</label><input type="text" name="zip" required><div class="field-error">Enter a valid postal code</div></div>
+              <div class="form-field"><label>Delivery Notes (optional)</label><input type="text" name="notes"></div>
+            </div>
+          </div>
+
+          <div class="form-card">
+            <h4><span class="step-num">3</span> Payment Method</h4>
+            <div class="pay-options">
+              <div class="pay-option active">
+                <input type="radio" name="payment" value="cod" checked>
+                <div><strong>Cash on Delivery</strong><div style="font-size:12.5px; color:var(--steel);">Pay when your order arrives</div></div>
+                <div class="pay-icons"><i class="fa-solid fa-money-bill-wave"></i></div>
+              </div>
+              <div class="pay-option">
+                <input type="radio" name="payment" value="credit">
+                <div style="flex:1;">
+                  <strong>Credit Card</strong><div style="font-size:12.5px; color:var(--steel);">Visa, Mastercard, Amex</div>
+                  <div class="pay-detail">
+                    <div class="form-field" style="margin-top:14px;"><label>Card Number</label><input type="text" id="cardNumber" name="cardNumber" placeholder="1234 5678 9012 3456"><div class="field-error">Enter a valid card number</div></div>
+                    <div class="form-grid">
+                      <div class="form-field"><label>Expiry</label><input type="text" id="cardExpiry" name="cardExpiry" placeholder="MM/YY"><div class="field-error">Enter a valid expiry (MM/YY)</div></div>
+                      <div class="form-field"><label>CVC</label><input type="text" id="cardCvc" name="cardCvc" placeholder="123" maxlength="4"><div class="field-error">Enter a valid CVC</div></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="pay-icons"><i class="fa-brands fa-cc-visa"></i><i class="fa-brands fa-cc-mastercard"></i></div>
+              </div>
+              <div class="pay-option">
+                <input type="radio" name="payment" value="debit">
+                <div><strong>Debit Card</strong><div style="font-size:12.5px; color:var(--steel);">Direct bank debit card</div></div>
+                <div class="pay-icons"><i class="fa-solid fa-credit-card"></i></div>
+              </div>
+              <div class="pay-option">
+                <input type="radio" name="payment" value="paypal">
+                <div><strong>PayPal</strong><div style="font-size:12.5px; color:var(--steel);">You'll be redirected to PayPal to complete purchase</div></div>
+                <div class="pay-icons"><i class="fa-brands fa-cc-paypal"></i></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="summary-box">
+            <h3>Order Summary</h3>
+            <div id="order-summary-items"></div>
+            <div class="summary-row"><span>Subtotal</span><span id="co-subtotal">$0.00</span></div>
+            <div class="summary-row" id="co-discount-row" style="display:none; color:var(--success);"><span>Coupon Discount</span><span id="co-discount">-$0.00</span></div>
+            <div class="summary-row"><span>Shipping</span><span id="co-shipping">$0.00</span></div>
+            <div class="summary-row"><span>Tax</span><span id="co-tax">$0.00</span></div>
+            <div class="summary-row total"><span>Total</span><span id="co-total">$0.00</span></div>
+            <button type="submit" class="btn btn-accent btn-block ripple" style="margin-top:20px;"><i class="fa-solid fa-lock"></i> Place Order</button>
+            <p style="text-align:center; font-size:11.5px; color:var(--steel); margin-top:12px;"><i class="fa-solid fa-shield-halved"></i> Secure 256-bit SSL encrypted checkout</p>
+          </div>
+        </div>
+      </div>
+    </form>
+
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-bottom" style="border-top:1px solid rgba(255,255,255,.1); padding-top:24px;">
+      <span>© 2026 MSUNK. All rights reserved.</span>
+      <div class="foot-pay"><i class="fa-brands fa-cc-visa"></i><i class="fa-brands fa-cc-mastercard"></i><i class="fa-brands fa-cc-paypal"></i></div>
+    </div>
+  </div>
+</footer>
+
+<!-- Success Modal -->
+<div class="success-overlay" id="success-overlay">
+  <div class="success-box">
+    <div class="success-check"><i class="fa-solid fa-check"></i></div>
+    <h2>Order Placed!</h2>
+    <p style="color:var(--steel); margin-top:8px;">Thank you — your MSUNK order has been confirmed. A receipt has been sent to your email.</p>
+    <div class="order-num">Order #<span id="order-number"></span></div>
+    <a href="index.html" class="btn btn-primary btn-block ripple">Continue Shopping</a>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/checkout.js"></script>
+<script src="js/footer.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
